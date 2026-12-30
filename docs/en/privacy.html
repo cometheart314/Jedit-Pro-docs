@@ -20,7 +20,7 @@
 <main>
   <section>
     <h2>Overview</h2>
-    <p>Jedit Pro (the "App") is a macOS application provided by Artman21 Inc. ("we", "us"). We respect user privacy. The App does not collect, store, or transmit any personal information to third parties.</p>
+    <p>Jedit Pro (the "App") is an application for macOS, iOS, and iPadOS provided by Artman21 Inc. ("we", "us"). We respect user privacy. We do not collect or store any personal information through the App. Text is sent to Google only if you set up Google voices for text-to-speech (see &ldquo;Text-to-Speech&rdquo; below).</p>
   </section>
 
   <section>
@@ -38,17 +38,21 @@
 
   <section>
     <h2>Network Communication</h2>
-    <p>Jedit Pro does not connect to our servers. It never records application launches or transmits usage statistics. The network is used only in response to your own actions, in the following cases:</p>
+    <p>At launch, the macOS version reads an announcements file that we publish on our support site (GitHub Pages). It only reads the file; the application sends no information of its own. Whether you have read an announcement is stored only on your Mac. The iOS and iPadOS version does not read this file.</p>
+    <p>The App never records application launches or transmits usage statistics, and there is no mechanism that counts launches or users.</p>
+    <p>The App communicates with Apple's App Store to show purchase options, make purchases, and check your purchase status. That communication is governed by Apple's privacy policy.</p>
+    <p>Otherwise, the network is used only in response to your own actions, in the following cases:</p>
     <ul>
       <li>When a Markdown document references an image at an external URL, that image is fetched in order to display it</li>
       <li>When you configure text-to-speech to use Google Cloud Text-to-Speech (see &ldquo;Text-to-Speech&rdquo; below)</li>
-      <li>When you enable the MCP server (see &ldquo;MCP Server and AI Client Integration&rdquo; below; traffic stays within your own Mac)</li>
+      <li>When you enable the MCP server in the macOS version (see &ldquo;MCP Server and AI Client Integration&rdquo; below; traffic stays within your own Mac)</li>
     </ul>
   </section>
 
   <section>
     <h2>Text-to-Speech</h2>
-    <p>By default, text-to-speech uses the speech synthesis built into macOS and involves no network communication. Only if you enter your own Google Cloud Text-to-Speech API key in Preferences is the text to be spoken sent to Google's servers, which return the synthesized audio. That communication is governed by Google's privacy policy and terms of service. The API key is stored locally on your Mac and is never transmitted to us. If you prefer not to send text to an external service, simply leave the API key blank.</p>
+    <p>By default, text-to-speech uses the speech synthesis built into the operating system and involves no network communication. Only if you enter your own Google Cloud Text-to-Speech API key in the settings is the text to be spoken sent to Google's servers, which return the synthesized audio. That communication is governed by Google's privacy policy and terms of service. The API key is stored on your device and is never transmitted to us. If you prefer not to send text to an external service, simply leave the API key blank.</p>
+    <p>The iOS and iPadOS version asks for your permission to send text to Google the first time you use Google voices. If you do not allow it, the built-in voices are used. You can withdraw permission at any time in Settings &gt; Speech in the App.</p>
   </section>
 
   <section>
@@ -57,12 +61,12 @@
   </section>
 
   <section>
-    <h2>Files Accessed by Multi-File Find &amp; Replace</h2>
+    <h2>Files Accessed by Multi-File Find &amp; Replace (macOS)</h2>
     <p>The multi-file find &amp; replace feature operates only on files and folders explicitly specified by the user. These files are read or written locally for the search and replace operation; they are never transmitted externally. Search strings, replacement strings, and history are stored only in the local storage of your Mac.</p>
   </section>
 
   <section>
-    <h2>MCP Server and AI Client Integration</h2>
+    <h2>MCP Server and AI Client Integration (macOS)</h2>
     <p>If you choose to enable it, Jedit Pro can run a local MCP (Model Context Protocol) server. When this feature is enabled:</p>
     <ul>
       <li>The server binds to <code>127.0.0.1</code> (loopback) only and is reachable solely from within the same Mac. It cannot be accessed over the Internet.</li>
@@ -75,7 +79,8 @@
 
   <section>
     <h2>Local Data</h2>
-    <p>App settings (font size, display preferences, search history, presets, etc.) are stored only in the local storage of your Mac and are not transmitted externally.</p>
+    <p>App settings (font size, display preferences, search history, presets, etc.) and the trial start date are stored on your device and are not transmitted to us.</p>
+    <p>In the iOS and iPadOS version, file name suggestions are made by Apple Intelligence on your device, and document contents are not transmitted externally.</p>
   </section>
 
   <section>
@@ -83,7 +88,7 @@
     <p>For questions regarding privacy, please contact Artman21 User Support at <a href="mailto:support@artman21.co.jp">support@artman21.co.jp</a>.</p>
   </section>
 
-  <p style="margin-top: 48px; font-size: 13px; color: #888;">Last updated: August 20, 2026</p>
+  <p style="margin-top: 48px; font-size: 13px; color: #888;">Last updated: December 30, 2026</p>
 </main>
 <footer>
   <p>&copy; 2026 Satoshi Matsumoto. All rights reserved.</p>
